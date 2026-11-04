@@ -21,7 +21,7 @@ export default function Home() {
           </p>
 
           <a className="button" href="#work">
-            Explore my work <span aria-hidden="true">&#x2197;&#xFE0E;</span>
+            Explore my work <span aria-hidden="true">&#x2B08;&#xFE0E;</span>
           </a>
         </section>
 
