@@ -94,8 +94,8 @@ export default function Home() {
         <section id="contact" className="content-section">
           <p className="eyebrow">Get in touch</p>
           <h2>Let's connect.</h2>
-          <a className="contact-link" href="mailto:jessica@abstractmindfulness.com">
-            jessica@abstractmindfulness.com
+          <a className="contact-link" href="mailto:hello@jessicarodgers.dev">
+            hello@jessicarodgers.dev
           </a>
         </section>
       </main>
