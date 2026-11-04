@@ -1,0 +1,154 @@
+/* Project cards: staggered columns, varied image shapes, large title with arrow */
+
+.project-grid {
+  column-count: 2;
+  column-gap: 32px;
+  margin-top: 48px;
+}
+
+/* Each card is wrapped in an <article>. Keep it in one piece and space it out. */
+.project-grid > article {
+  break-inside: avoid;
+  margin-bottom: 72px;
+}
+
+/* Cards 1-3 fill the left column. Card 4 starts the right column, pushed down. */
+.project-grid > article:nth-child(3) {
+  break-after: column;
+}
+
+.project-grid > article:nth-child(4) {
+  padding-top: 96px;
+}
+
+.project-card {
+  display: block;
+  text-decoration: none;
+}
+
+.project-card-media {
+  position: relative;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--teal) 8%, var(--background));
+}
+
+/* Image shapes. Pick one per card with the shape prop. */
+.project-card-media--wide {
+  aspect-ratio: 4 / 3;
+}
+
+.project-card-media--standard {
+  aspect-ratio: 4 / 5;
+}
+
+.project-card-media--square {
+  aspect-ratio: 1 / 1;
+}
+
+.project-card-media--tall {
+  aspect-ratio: 2 / 3;
+}
+
+/* Website screenshots read best anchored to the top */
+.project-card-image {
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 500ms ease;
+}
+
+.project-card:hover .project-card-image {
+  transform: scale(1.03);
+}
+
+.project-card-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--teal);
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  opacity: 0.35;
+}
+
+/* Title on the left, arrow on the right */
+.project-card-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 20px;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.project-card-arrow {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  margin-top: 0.3rem;
+  transition: transform 250ms ease, color 250ms ease;
+}
+
+.project-card:hover .project-card-arrow {
+  color: var(--teal);
+  transform: translate(4px, -4px);
+}
+
+/*project tags */
+
+.project-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  margin: 12px 0 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card-tags li {
+  color: var(--muted);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.85rem;
+}
+
+.project-card-tags li + li::before{
+  content:"/";
+  content:"/" /"";
+  margin-right: 10px;
+  color: var(--coral);
+}
+
+/* On small screens: one column, no offset */
+@media (max-width: 800px) {
+  .project-grid {
+    column-count: 1;
+  }
+
+  .project-grid > article:nth-child(3) {
+    break-after: auto;
+  }
+
+  .project-grid > article:nth-child(4) {
+    padding-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card-image,
+  .project-card-arrow {
+    transition: none;
+  }
+
+  .project-card:hover .project-card-image,
+  .project-card:hover .project-card-arrow {
+    transform: none;
+  }
+}
