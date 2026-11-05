@@ -1,4 +1,5 @@
 import ProjectCard from '@/components/ProjectCard';
+import NorthArrowIcon from '@/components/NorthArrowIcon';
 export default function Home() {
   return (
     <>
@@ -21,7 +22,7 @@ export default function Home() {
           </p>
 
           <a className="button" href="#work">
-            Explore my work <span aria-hidden="true">&#x2B08;&#xFE0E;</span>
+            Explore my work  <NorthArrowIcon className="arrow-icon" />
           </a>
         </section>
 

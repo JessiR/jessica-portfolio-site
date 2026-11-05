@@ -126,6 +126,14 @@ h1 span {
   transition: transform 180ms ease;
 }
 
+.button .arrow-icon{
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
 .button:hover {
   transform: translateY(-3px);
 }
