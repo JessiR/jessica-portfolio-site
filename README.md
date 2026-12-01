@@ -1,69 +1,59 @@
-# Jessica Rodgers — Portfolio
+# Jessica Rodgers | Portfolio
 
-A portfolio site for a WordPress developer, built with Next.js. It showcases WordPress builds as case studies, with a focus on how designs become fast, accessible, easy-to-manage sites.
+Portfolio site for a WordPress developer with 16+ years of experience. It showcases WordPress builds, with a focus on turning designs into fast, accessible, easy-to-manage websites.
 
-**Live site:** [jessicarodgers.dev](https://jessicarodgers.dev) _(coming soon)_
+**Live site:** [jessica-portfolio-c1hu.vercel.app](https://jessica-portfolio-c1hu.vercel.app) (jessicarodgers.dev coming soon)
 
 ## Status
 
-Work in progress. Currently building the homepage, project cards, and case study template.
+Work in progress. The homepage and project cards are live. Case study pages are being built.
 
-## Tech Stack
+## Tech stack
 
 - [Next.js](https://nextjs.org) (App Router) with JavaScript
-- CSS Modules and global CSS variables
-- [Geist](https://vercel.com/font) via `next/font`
-- Hosted on [Vercel](https://vercel.com) _(planned)_
-- Headless WordPress as the content source _(planned)_
+- Plain CSS, split into files by section
+- Geist and Geist Mono through `next/font`
+- Deployed on [Vercel](https://vercel.com) from GitHub
 
-## Getting Started
+## Run it locally
 
 ```bash
+git clone https://github.com/JessiR/jessica-portfolio-site.git
+cd jessica-portfolio-site
 npm install
 npm run dev
 ```
 
 Then open [http://localhost:3000](http://localhost:3000).
 
-## Project Structure
+## Project structure
 
 ```
 src/
-  app/            Pages, layout, and global styles
-    projects/     Case study routes
-  components/     Reusable components (e.g. ProjectCard)
+  app/          Pages, layout, project pages, and styles
+  components/   Reusable components (ProjectCard, NorthArrowIcon)
 public/
-  images/projects/  Project images
+  images/       Project screenshots
 ```
 
-## Design Notes
+## Design notes
 
-| Token        | Value     |
-| ------------ | --------- |
-| Background   | `#faf9f6` |
-| Text         | `#202b33` |
-| Muted        | `#52616b` |
-| Teal         | `#087f83` |
-| Coral        | `#f38570` |
-| Line         | `#dcdedb` |
+| Token      | Value     |
+| ---------- | --------- |
+| Background | `#faf9f6` |
+| Text       | `#202b33` |
+| Muted      | `#52616b` |
+| Teal       | `#087f83` |
+| Coral      | `#f38570` |
+| Line       | `#dcdedb` |
 
 ## Roadmap
 
-1. Static portfolio with case studies, deployed to Vercel
-2. Connect headless WordPress (WPGraphQL) as the content source
-3. Custom Gutenberg patterns and blocks rendered in Next.js
+1. Case study pages showing each design next to the finished build
+2. Screenshots for every project
+3. Connect headless WordPress as the content source
+4. Custom Gutenberg patterns and blocks
 
 ## Contact
 
-[jessicarodgers.dev](https://jessicarodgers.dev) · [LinkedIn](www.linkedin.com/in/jessica-rodgers-5a153710) · [GitHub](https://github.com/JessiR)
-
-What to adjust
-
-Update Status and the Roadmap as you go. A README that matches reality is more convincing than one that overpromises, so mark things “planned” until they exist.
-Fill in your LinkedIn and GitHub links, or delete that line for now.
-If you’ve changed fonts or the folder structure, edit those sections to match.
-Once the site is live, add a screenshot near the top. It’s the most effective single addition to a README.
-
-As the project grows, a short “Decisions” section (why Next.js, why headless) is a nice way to show your thinking to technical interviewers.
-
-When you’re ready, send me globals.css, layout.js, page.js, page.module.css, ProjectCard.js, and the contents of src/app/projects, and we’ll keep building.
+Get in touch through the [contact section](https://jessica-portfolio-c1hu.vercel.app/#contact) of the site.
