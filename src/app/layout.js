@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Jessica Rodgers | Wordpress Developer",
+  title: "Jessica Rodgers | WordPress Developer",
   description: "WordPress developer with 16+ years of experience turning designs into fast, easy-to-manage websites.",
 };
 
